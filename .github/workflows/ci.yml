@@ -20,7 +20,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    premissions:
+    permissions:
       contents: read
       id-token: write
 
